@@ -84,6 +84,12 @@
         process-next;
         };
 
+        mouse_speed {
+            layers = <6>;
+            input-processors = <&zip_x_scaler 3 2>;
+            process-next;
+        };
+
         input-processors = <&zip_temp_layer 6 2500>;
 
     };
